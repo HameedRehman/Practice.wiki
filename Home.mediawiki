@@ -1,0 +1,12 @@
+<?php include_once('header.php'); ?> 
+<div class="container">
+    <div>
+      <legend><h3 align="center"> Wellcome to E-Buy.com </h3> </legend>     
+    </div>
+    
+    
+    <div class=""> </div>
+    <div class=""> </div>
+</div>
+<?php include_once('footer.php');
+
