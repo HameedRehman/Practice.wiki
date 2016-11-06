@@ -1,1 +1,1 @@
-<div style="background-color:green">Footer</div>
+<div style="background-color:green; height:20%; width:40%;">Footer</div>
